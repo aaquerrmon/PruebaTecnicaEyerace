@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+uv.lock.bak
+*.pt
+*.ts
+outputs/*
+!outputs/.gitkeep
+data/catalog/.embeddings_*.npz
+.env
